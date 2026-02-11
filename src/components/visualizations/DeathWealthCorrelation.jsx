@@ -84,8 +84,8 @@ export default function DeathWealthCorrelation() {
         <p className="text-corruption-grey text-lg">Public records show correlation: deaths and disclosed wealth increased during the same period. Data suggests further review.</p>
       </motion.div>
 
-      <div className="relative">
-        <ResponsiveContainer width="100%" height={600}>
+      <div className="relative chart-container bg-void-black border-2 border-blood-red rounded-lg p-6">
+        <ResponsiveContainer width="100%" height={500} minHeight={400}>
           <ComposedChart data={chartData} margin={{ top: 20, right: 80, left: 80, bottom: 60 }}>
             <defs>
               <linearGradient id="deathGradient" x1="0" y1="0" x2="0" y2="1">

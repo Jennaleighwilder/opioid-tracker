@@ -20,13 +20,31 @@ export default function OffshoreGlobe() {
         <p className="text-corruption-grey text-lg">SEC filings and corporate registries show entities in Cayman, Bermuda, BVI. $641M flows documented. Tax impact estimated at $167M based on publicly available data.</p>
       </motion.div>
 
-      <div className="bg-void-black border-2 border-offshore-teal rounded-lg p-8 mb-8">
-        <div className="aspect-video bg-hedge-fund-black rounded flex items-center justify-center text-corruption-grey">
-          <div className="text-center">
-            <p className="text-6xl mb-4">🌐</p>
-            <p className="text-xl">Tax Haven Map</p>
-            <p className="text-offshore-teal mt-2">Cayman • Bermuda • BVI</p>
-            <p className="text-blood-red mt-4">Ugland House: 18,857 entities registered per public records</p>
+      <div className="bg-void-black border-2 border-offshore-teal rounded-lg p-8 mb-8 chart-container">
+        <div className="aspect-video bg-hedge-fund-black rounded overflow-hidden relative min-h-[300px]">
+          <svg viewBox="0 0 800 400" className="w-full h-full" preserveAspectRatio="xMidYMid meet">
+            {/* Simple world outline */}
+            <ellipse cx="400" cy="200" rx="360" ry="170" fill="none" stroke="#006666" strokeWidth="1" opacity="0.3" />
+            {/* Continental blobs */}
+            <path d="M 120 80 L 280 90 L 320 180 L 240 280 L 80 220 Z" fill="#0d2d2d" stroke="#00CED1" strokeWidth="0.5" opacity="0.6" />
+            <path d="M 400 60 L 580 100 L 620 220 L 520 320 L 380 280 Z" fill="#0d2d2d" stroke="#00CED1" strokeWidth="0.5" opacity="0.6" />
+            <path d="M 550 200 L 720 180 L 750 300 L 640 340 L 520 280 Z" fill="#0d2d2d" stroke="#00CED1" strokeWidth="0.5" opacity="0.6" />
+            {/* Tax haven markers */}
+            {[
+              { x: 280, y: 220, label: 'Cayman Islands', value: '$641M', r: 18 },
+              { x: 420, y: 160, label: 'Bermuda', value: '$150M', r: 14 },
+              { x: 520, y: 240, label: 'BVI', value: '$80M', r: 12 }
+            ].map((h, i) => (
+              <g key={i} className="chart-enter particle-float" style={{ animationDelay: `${i * 0.2}s` }}>
+                <circle cx={h.x} cy={h.y} r={h.r} fill="#00CED1" fillOpacity="0.4" stroke="#00CED1" strokeWidth="2" />
+                <circle cx={h.x} cy={h.y} r={6} fill="#00CED1" />
+                <text x={h.x} y={h.y + h.r + 18} fill="#00CED1" textAnchor="middle" fontSize="13" fontWeight="bold">{h.label}</text>
+                <text x={h.x} y={h.y + h.r + 32} fill="#fff" textAnchor="middle" fontSize="11">{h.value}</text>
+              </g>
+            ))}
+          </svg>
+          <div className="absolute bottom-4 left-4 right-4 text-center text-corruption-grey text-sm">
+            Tax Haven Map — Cayman • Bermuda • BVI | Ugland House: 18,857 entities (public records)
           </div>
         </div>
       </div>

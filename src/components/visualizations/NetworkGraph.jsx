@@ -44,6 +44,7 @@ export default function NetworkGraph() {
 
     const svg = d3.select(svgRef.current);
     svg.selectAll('*').remove();
+    svg.append('rect').attr('width', width).attr('height', height).attr('fill', '#0d0d0d');
 
     const link = svg.append('g').selectAll('line')
       .data(links)
@@ -75,9 +76,13 @@ export default function NetworkGraph() {
     function dragended(event) { event.subject.fx = null; event.subject.fy = null; simulation.alphaTarget(0); }
 
     simulation.on('tick', () => {
-      link.attr('x1', d => d.source.x).attr('y1', d => d.source.y).attr('x2', d => d.target.x).attr('y2', d => d.target.y);
-      node.attr('cx', d => d.x).attr('cy', d => d.y);
-      label.attr('x', d => d.x).attr('y', d => d.y);
+      link
+        .attr('x1', d => d.source?.x ?? 0)
+        .attr('y1', d => d.source?.y ?? 0)
+        .attr('x2', d => d.target?.x ?? 0)
+        .attr('y2', d => d.target?.y ?? 0);
+      node.attr('cx', d => d.x ?? width / 2).attr('cy', d => d.y ?? height / 2);
+      label.attr('x', d => d.x ?? width / 2).attr('y', d => d.y ?? height / 2);
     });
   }, []);
 
@@ -89,8 +94,8 @@ export default function NetworkGraph() {
         <p className="text-corruption-grey text-lg">SEC filings show board positions, ownership links, and entity structures. Drag nodes to explore. No assertion of illegal coordination.</p>
       </motion.div>
 
-      <div className="bg-void-black border-2 border-corruption-grey rounded-lg p-6 overflow-x-auto">
-        <svg ref={svgRef} width={800} height={600} />
+      <div className="bg-void-black border-2 border-corruption-grey rounded-lg p-6 overflow-x-auto chart-container min-h-[400px]">
+        <svg ref={svgRef} width={800} height={600} className="block" />
       </div>
 
       <div className="mt-8 flex gap-4">

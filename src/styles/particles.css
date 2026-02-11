@@ -1,0 +1,32 @@
+/* Particle & Animation Effects */
+
+@keyframes float-particle {
+  0%, 100% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(-10px) translateX(5px);
+    opacity: 1;
+  }
+}
+
+.particle-float {
+  animation: float-particle 3s ease-in-out infinite;
+}
+
+/* Chart data point pulse */
+@keyframes data-point-pulse {
+  0%, 100% {
+    r: 4;
+    opacity: 1;
+  }
+  50% {
+    r: 6;
+    opacity: 0.8;
+  }
+}
+
+.data-point-active {
+  animation: data-point-pulse 1.5s ease-in-out infinite;
+}

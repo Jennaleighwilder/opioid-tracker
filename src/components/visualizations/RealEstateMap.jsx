@@ -26,12 +26,28 @@ export default function RealEstateMap() {
         <p className="text-corruption-grey text-lg">Properties disclosed in public records and news reports. Holdings accumulated during the documented period.</p>
       </motion.div>
 
-      <div className="bg-void-black border-2 border-gold-bars rounded-lg p-8 mb-8">
-        <div className="aspect-video bg-hedge-fund-black rounded flex items-center justify-center text-corruption-grey">
-          <div className="text-center">
-            <p className="text-4xl mb-4">🗺️</p>
-            <p className="text-xl">Property Map</p>
-            <p className="text-sm mt-2">NYC • Los Angeles • Hamptons • Ottawa</p>
+      <div className="bg-void-black border-2 border-gold-bars rounded-lg p-8 mb-8 chart-container">
+        <div className="aspect-video bg-hedge-fund-black rounded overflow-hidden relative min-h-[300px]">
+          <svg viewBox="0 0 800 500" className="w-full h-full" preserveAspectRatio="xMidYMid meet">
+            {/* Simple US outline */}
+            <path d="M 200 80 L 450 60 L 720 120 L 750 350 L 500 420 L 150 380 L 80 200 Z" fill="#1a1a1a" stroke="#FFD700" strokeWidth="1" opacity="0.5" />
+            {/* Property pins: NYC, LA, Hamptons, Ottawa */}
+            {[
+              { x: 580, y: 180, label: 'NYC', color: '#FFD700' },
+              { x: 180, y: 320, label: 'Los Angeles', color: '#FFD700' },
+              { x: 580, y: 150, label: 'Hamptons', color: '#FFD700' },
+              { x: 650, y: 120, label: 'Ottawa', color: '#00CED1' }
+            ].map((pin, i) => (
+              <g key={i} className="chart-enter" style={{ animationDelay: `${i * 0.1}s` }}>
+                <circle cx={pin.x} cy={pin.y} r={12} fill={pin.color} opacity="0.9" stroke="#fff" strokeWidth="2" />
+                <circle cx={pin.x} cy={pin.y} r={4} fill="#1a1a1a" />
+                <text x={pin.x} y={pin.y + 28} fill="#fff" textAnchor="middle" fontSize="12">{pin.label}</text>
+              </g>
+            ))}
+          </svg>
+          <div className="absolute bottom-4 left-4 right-4 flex justify-between text-corruption-grey text-sm">
+            <span>Property Map</span>
+            <span>NYC • Los Angeles • Hamptons • Ottawa</span>
           </div>
         </div>
       </div>
