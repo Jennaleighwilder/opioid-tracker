@@ -102,8 +102,8 @@ export default function SankeyBloodMoney() {
     <div className="viz-container">
       <Link to="/" className="text-blood-red hover:text-gold-bars mb-4 inline-block">← Back to Dashboard</Link>
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-6">
-        <h2 className="text-4xl font-bold text-gold-bars mb-2 text-shadow-glow">Blood Money Flow</h2>
-        <p className="text-corruption-grey text-lg">$54B settlement → 90% to MAT → Indivior → Oaktree → Offshore/Politics</p>
+        <h2 className="text-4xl font-bold text-gold-bars mb-2 text-shadow-glow">Settlement Fund Flow</h2>
+        <p className="text-corruption-grey text-lg">Per court settlements and state disbursement records: $54B → ~90% to MAT → Indivior/Alkermes → entities with disclosed ownership → offshore/political</p>
       </motion.div>
 
       <div className="bg-void-black border-2 border-gold-bars rounded-lg p-6 overflow-x-auto">

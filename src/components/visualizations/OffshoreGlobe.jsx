@@ -16,8 +16,8 @@ export default function OffshoreGlobe() {
     <div className="viz-container">
       <Link to="/" className="text-blood-red hover:text-gold-bars mb-4 inline-block">← Back to Dashboard</Link>
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-6">
-        <h2 className="text-4xl font-bold text-offshore-teal mb-2 text-shadow-glow">Offshore Globe</h2>
-        <p className="text-corruption-grey text-lg">$641M extracted to tax havens. Cayman, Bermuda, BVI. Tax avoided: $167M.</p>
+        <h2 className="text-4xl font-bold text-offshore-teal mb-2 text-shadow-glow">Offshore Entity Network</h2>
+        <p className="text-corruption-grey text-lg">SEC filings and corporate registries show entities in Cayman, Bermuda, BVI. $641M flows documented. Tax impact estimated at $167M based on publicly available data.</p>
       </motion.div>
 
       <div className="bg-void-black border-2 border-offshore-teal rounded-lg p-8 mb-8">
@@ -26,7 +26,7 @@ export default function OffshoreGlobe() {
             <p className="text-6xl mb-4">🌐</p>
             <p className="text-xl">Tax Haven Map</p>
             <p className="text-offshore-teal mt-2">Cayman • Bermuda • BVI</p>
-            <p className="text-blood-red mt-4">Ugland House: 18,857 companies in one building</p>
+            <p className="text-blood-red mt-4">Ugland House: 18,857 entities registered per public records</p>
           </div>
         </div>
       </div>

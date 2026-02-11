@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Disclaimer from './components/Disclaimer';
 import RealTimeTicker from './components/visualizations/RealTimeTicker';
 import Dashboard from './components/Dashboard';
 import DeathWealthCorrelation from './components/visualizations/DeathWealthCorrelation';
@@ -18,6 +19,7 @@ function App() {
   return (
     <Router>
       <div className="min-h-screen bg-rx-cream text-label-black">
+        <Disclaimer />
         <RealTimeTicker />
         <Routes>
           <Route path="/" element={<Dashboard />} />
@@ -36,6 +38,7 @@ function App() {
           <Route path="/offshore" element={<OffshoreGlobe />} />
           <Route path="/memorial" element={<VictimMemorial />} />
         </Routes>
+        <Disclaimer />
       </div>
     </Router>
   );

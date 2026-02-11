@@ -24,8 +24,8 @@ export default function Timeline() {
     <div className="viz-container">
       <Link to="/" className="text-blood-red hover:text-gold-bars mb-4 inline-block">← Back to Dashboard</Link>
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-6">
-        <h2 className="text-4xl font-bold text-emergency-orange mb-2 text-shadow-glow">Crisis Timeline</h2>
-        <p className="text-corruption-grey text-lg">Key events from OxyContin launch to present-day extraction.</p>
+        <h2 className="text-4xl font-bold text-emergency-orange mb-2 text-shadow-glow">Documented Timeline</h2>
+        <p className="text-corruption-grey text-lg">Key events from OxyContin launch to present, per court records, SEC filings, and news reports.</p>
       </motion.div>
 
       <div className="relative">

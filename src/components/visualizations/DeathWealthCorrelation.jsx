@@ -81,7 +81,7 @@ export default function DeathWealthCorrelation() {
       <Link to="/" className="text-blood-red hover:text-gold-bars mb-4 inline-block">← Back to Dashboard</Link>
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="mb-6">
         <h2 className="text-4xl font-bold text-blood-red mb-2 text-shadow-glow">The Death-Wealth Correlation</h2>
-        <p className="text-corruption-grey text-lg">As deaths climb, billionaire wealth soars. This is not coincidence—it's extraction.</p>
+        <p className="text-corruption-grey text-lg">Public records show correlation: deaths and disclosed wealth increased during the same period. Data suggests further review.</p>
       </motion.div>
 
       <div className="relative">
@@ -132,9 +132,9 @@ export default function DeathWealthCorrelation() {
       </div>
 
       <div className="mt-8 p-6 bg-void-black border-2 border-blood-red rounded-lg">
-        <p className="text-settlement-white text-lg font-semibold mb-2">📊 What This Shows:</p>
+        <p className="text-settlement-white text-lg font-semibold mb-2">📊 What This Documents:</p>
         <p className="text-corruption-grey">
-          This chart proves the correlation between the opioid crisis and billionaire wealth extraction. As deaths climbed from 0 to 1.2 million, hedge fund billionaires' wealth grew by $4.8 billion. The settlement—designed to help victims—instead enriched the vulture capitalists who control the MAT drug companies. <span className="text-blood-red font-bold">Deaths up = Wealth up.</span>
+          CDC mortality data and Forbes/disclosure net worth figures show a correlation observed during the same period: as opioid-involved deaths increased, financial disclosures report growth in hedge fund principals' wealth. Settlement terms allocated funds to MAT spending; companies producing MAT drugs have disclosed hedge fund ownership. <span className="text-blood-red font-bold">Correlation observed; causation not asserted.</span>
         </p>
       </div>
     </div>

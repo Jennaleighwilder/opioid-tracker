@@ -85,8 +85,8 @@ export default function NetworkGraph() {
     <div className="viz-container">
       <Link to="/" className="text-blood-red hover:text-gold-bars mb-4 inline-block">← Back to Dashboard</Link>
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-6">
-        <h2 className="text-4xl font-bold text-blood-red mb-2 text-shadow-glow">Corruption Network</h2>
-        <p className="text-corruption-grey text-lg">Board interlocks, ownership links, and offshore connections. Drag nodes to explore.</p>
+        <h2 className="text-4xl font-bold text-blood-red mb-2 text-shadow-glow">Ownership & Connection Network</h2>
+        <p className="text-corruption-grey text-lg">SEC filings show board positions, ownership links, and entity structures. Drag nodes to explore. No assertion of illegal coordination.</p>
       </motion.div>
 
       <div className="bg-void-black border-2 border-corruption-grey rounded-lg p-6 overflow-x-auto">

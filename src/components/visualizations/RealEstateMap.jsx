@@ -22,8 +22,8 @@ export default function RealEstateMap() {
     <div className="viz-container">
       <Link to="/" className="text-blood-red hover:text-gold-bars mb-4 inline-block">← Back to Dashboard</Link>
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-6">
-        <h2 className="text-4xl font-bold text-gold-bars mb-2 text-shadow-glow">Billionaire Real Estate</h2>
-        <p className="text-corruption-grey text-lg">Properties bought with opioid extraction profits.</p>
+        <h2 className="text-4xl font-bold text-gold-bars mb-2 text-shadow-glow">Reported Property Holdings</h2>
+        <p className="text-corruption-grey text-lg">Properties disclosed in public records and news reports. Holdings accumulated during the documented period.</p>
       </motion.div>
 
       <div className="bg-void-black border-2 border-gold-bars rounded-lg p-8 mb-8">

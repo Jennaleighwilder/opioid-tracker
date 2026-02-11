@@ -15,8 +15,8 @@ export default function FamilyDynastyTree() {
     <div className="viz-container">
       <Link to="/" className="text-blood-red hover:text-gold-bars mb-4 inline-block">← Back to Dashboard</Link>
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-6">
-        <h2 className="text-4xl font-bold text-gold-bars mb-2 text-shadow-glow">Family Dynasty Tree</h2>
-        <p className="text-corruption-grey text-lg">Wealth passed through generations. Foundations tax-free. Perpetual extraction machine.</p>
+        <h2 className="text-4xl font-bold text-gold-bars mb-2 text-shadow-glow">Family Wealth & Foundations</h2>
+        <p className="text-corruption-grey text-lg">Financial disclosures report wealth structures. Foundation assets per IRS 990 filings. Estate transfer patterns documented.</p>
       </motion.div>
 
       <div className="space-y-6">
@@ -41,10 +41,10 @@ export default function FamilyDynastyTree() {
       </div>
 
       <div className="mt-8 p-6 bg-void-black border-2 border-blood-red rounded-lg">
-        <p className="text-settlement-white font-bold mb-2">The Perpetual Machine</p>
+        <p className="text-settlement-white font-bold mb-2">Documented Patterns</p>
         <p className="text-corruption-grey">
-          Wealth flows to foundations → tax-free → children inherit → reinvest in same extraction system. 
-          Projected 2044: Same families control MAT market. Zero accountability.
+          IRS 990 filings show foundation assets. Estate structures permit wealth transfer. 
+          Ownership patterns in MAT-related companies continue per SEC disclosures.
         </p>
       </div>
     </div>

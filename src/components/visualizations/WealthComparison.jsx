@@ -60,8 +60,8 @@ export default function WealthComparison() {
     <div className="viz-container">
       <Link to="/" className="text-blood-red hover:text-gold-bars mb-4 inline-block">← Back to Dashboard</Link>
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-6">
-        <h2 className="text-4xl font-bold text-gold-bars mb-2 text-shadow-glow">Victims vs. Vultures: The Wealth Gap</h2>
-        <p className="text-corruption-grey text-lg">One billionaire's mansion = thousands of victims' settlements. The math is horrifying.</p>
+        <h2 className="text-4xl font-bold text-gold-bars mb-2 text-shadow-glow">Victims vs. Billionaires: The Documented Gap</h2>
+        <p className="text-corruption-grey text-lg">Settlement documents show ~$10K average victim compensation. Forbes reports net worth. Property records show holdings. Mathematical comparison for context.</p>
       </motion.div>
 
       <div className="flex space-x-4 mb-8">
@@ -124,7 +124,7 @@ export default function WealthComparison() {
       </div>
 
       <div className="border-2 border-blood-red rounded-lg p-6 bg-void-black">
-        <h3 className="text-2xl font-bold text-blood-red mb-4">The Brutal Math: Stacking Victims to Equal One Billionaire</h3>
+        <h3 className="text-2xl font-bold text-blood-red mb-4">Mathematical Comparison: Settlement Amounts vs. Reported Net Worth</h3>
         <button onClick={() => setShowAnimation(!showAnimation)} className="px-6 py-3 bg-blood-red text-settlement-white rounded-lg font-bold hover:bg-arterial-red transition-colors mb-4">
           {showAnimation ? 'Reset' : 'Show Visual Comparison'}
         </button>
@@ -158,11 +158,11 @@ export default function WealthComparison() {
       </div>
 
       <div className="mt-8 p-6 bg-void-black border-2 border-blood-red rounded-lg">
-        <p className="text-settlement-white text-lg font-semibold mb-2">💀 The Bottom Line:</p>
+        <p className="text-settlement-white text-lg font-semibold mb-2">💀 Documented Comparison:</p>
         <p className="text-corruption-grey">
-          Paul Singer's <span className="text-gold-bars font-bold">$6.7 billion</span> equals <span className="text-blood-red font-bold">{formatNumber(670000)} victims</span> at $10,000 each.
-          Bruce Karsh's <span className="text-gold-bars font-bold">$68.82 million Holmby Hills mansion</span> alone equals <span className="text-blood-red font-bold">{formatNumber(6882)} victims</span>.
-          The settlement wasn't designed to help victims. It was designed to transfer wealth to billionaires.
+          Forbes reports Singer net worth <span className="text-gold-bars font-bold">$6.7 billion</span>—mathematical equivalent of <span className="text-blood-red font-bold">{formatNumber(670000)} victims</span> at $10,000 settlement average.
+          Property records show Karsh Holmby Hills at <span className="text-gold-bars font-bold">$68.82 million</span>—equivalent to <span className="text-blood-red font-bold">{formatNumber(6882)} victims</span>.
+          Settlement allocation terms and victim compensation amounts per court documents.
         </p>
       </div>
     </div>

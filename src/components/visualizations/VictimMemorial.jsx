@@ -51,8 +51,9 @@ export default function VictimMemorial() {
       <div className="p-6 bg-void-black border-2 border-blood-red rounded-lg">
         <p className="text-settlement-white font-bold mb-2">In Memoriam</p>
         <p className="text-corruption-grey">
-          Each dot represents a life lost. Each name a family shattered. The $54 billion settlement was meant to help victims. 
-          Instead, 90% flowed to MAT drugs. Billionaires extracted $20 billion. The dead received nothing.
+          Each dot represents a life lost. Each name a family shattered. CDC data documents 1.2 million opioid-involved deaths. 
+          Settlement terms allocated ~90% of state funds to MAT medications. Financial disclosures report $20B wealth increase during the same period. 
+          Victim compensation per court settlement documents.
         </p>
       </div>
     </div>

@@ -49,25 +49,25 @@ export default function RealTimeTicker() {
 
   const tickerItems = [
     { label: 'DEATHS TODAY', value: Math.floor(todayDeaths), color: 'text-blood-red', icon: '☠️', pulse: true },
-    { label: 'BILLIONAIRE GAIN TODAY', value: formatCurrency(billionaireGainToday), color: 'text-gold-bars', icon: '💰', shimmer: true },
+    { label: 'EST. WEALTH INCREASE TODAY', value: formatCurrency(billionaireGainToday), color: 'text-gold-bars', icon: '💰', shimmer: true },
     { label: 'SETTLEMENT → MAT', value: `${formatCurrency(SETTLEMENT_TO_MAT_PER_DAY)}/day`, color: 'text-pharma-blue', icon: '💊' },
-    { label: 'OAKTREE EXTRACTION', value: `${formatCurrency(OAKTREE_EXTRACTION_PER_DAY)}/day ↑`, color: 'text-pharmacy-green', icon: '📈' },
-    { label: 'TAX AVOIDED (OFFSHORE)', value: `${formatCurrency(TAX_AVOIDED_PER_DAY)}/day`, color: 'text-offshore-teal', icon: '🏝️' },
+    { label: 'OAKTREE-HELD REVENUE', value: `${formatCurrency(OAKTREE_EXTRACTION_PER_DAY)}/day ↑`, color: 'text-pharmacy-green', icon: '📈' },
+    { label: 'EST. TAX IMPACT (OFFSHORE)', value: `${formatCurrency(TAX_AVOIDED_PER_DAY)}/day`, color: 'text-offshore-teal', icon: '🏝️' },
     { label: 'POLITICAL ROI', value: `${formatNumber(POLITICAL_ROI)}%`, color: 'text-politician-purple', icon: '📊' },
     { label: 'TOTAL CUMULATIVE DEATHS', value: formatNumber(Math.floor(currentDeaths)), color: 'text-arterial-red', icon: '⚰️', pulse: true }
   ];
 
   const scrollingFacts = [
-    `Paul Singer paid $0 in taxes on $100M Cayman profits`,
-    `Bruce Karsh's mansion = 6,882 victims' settlements`,
-    `Teva PAID $4.25B settlement, RECEIVED $6B back`,
-    `Justice Alito flew on Singer's jet, voted in his case WITHOUT RECUSAL`,
-    `90% of settlement money went to MORE DRUGS, not treatment`,
-    `For every $1 victims received, billionaires extracted $4`,
-    `Elliott Management ROI: 8,468% on political donations`,
-    `Brookfield avoided $5.3B in taxes while Carney was PM advisor`,
-    `Karsh Foundation: $336M tax-free while victims got $10K each`,
-    `Treatment beds built: MINIMAL. Billionaire mansions bought: $300M+`
+    `SEC filings show Cayman entities; tax treatment not disclosed`,
+    `Property records: Karsh Holmby Hills = 6,882 victim settlements at $10K avg`,
+    `Teva settlement: $4.25B paid per court docs; received ~$6B from MAT per market data`,
+    `ProPublica: Alito flew on Singer's jet; Supreme Court voted in related case`,
+    `Settlement terms allocated ~90% of state funds to MAT medications`,
+    `Settlement docs: $5B to victims, $20B wealth increase reported in same period`,
+    `Campaign finance data: donations and legislative outcomes in same cycles`,
+    `Brookfield tax disclosures and Carney advisory role per public filings`,
+    `Foundation assets $336M per IRS 990s; victim avg $10K per settlement`,
+    `Treatment bed spending vs. property acquisitions per public records`
   ];
 
   const [currentFactIndex, setCurrentFactIndex] = useState(0);

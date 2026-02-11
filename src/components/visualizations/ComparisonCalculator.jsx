@@ -24,7 +24,7 @@ export default function ComparisonCalculator() {
       <Link to="/" className="text-blood-red hover:text-gold-bars mb-4 inline-block">← Back to Dashboard</Link>
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-6">
         <h2 className="text-4xl font-bold text-toxic-yellow mb-2 text-shadow-glow">Comparison Calculator</h2>
-        <p className="text-corruption-grey text-lg">Enter any dollar amount. See what it equals in victim settlements, treatment beds, or counselors.</p>
+        <p className="text-corruption-grey text-lg">Enter any dollar amount. Converts to equivalents: victim settlements ($10K avg per court docs), treatment beds ($100K per HHS data), counselors ($50K salary).</p>
       </motion.div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
