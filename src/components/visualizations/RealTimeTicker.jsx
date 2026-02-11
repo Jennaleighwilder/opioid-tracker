@@ -51,7 +51,7 @@ export default function RealTimeTicker() {
     { label: 'DEATHS TODAY', value: Math.floor(todayDeaths), color: 'text-blood-red', icon: '☠️', pulse: true },
     { label: 'BILLIONAIRE GAIN TODAY', value: formatCurrency(billionaireGainToday), color: 'text-gold-bars', icon: '💰', shimmer: true },
     { label: 'SETTLEMENT → MAT', value: `${formatCurrency(SETTLEMENT_TO_MAT_PER_DAY)}/day`, color: 'text-pharma-blue', icon: '💊' },
-    { label: 'OAKTREE EXTRACTION', value: `${formatCurrency(OAKTREE_EXTRACTION_PER_DAY)}/day ↑`, color: 'text-money-green', icon: '📈' },
+    { label: 'OAKTREE EXTRACTION', value: `${formatCurrency(OAKTREE_EXTRACTION_PER_DAY)}/day ↑`, color: 'text-pharmacy-green', icon: '📈' },
     { label: 'TAX AVOIDED (OFFSHORE)', value: `${formatCurrency(TAX_AVOIDED_PER_DAY)}/day`, color: 'text-offshore-teal', icon: '🏝️' },
     { label: 'POLITICAL ROI', value: `${formatNumber(POLITICAL_ROI)}%`, color: 'text-politician-purple', icon: '📊' },
     { label: 'TOTAL CUMULATIVE DEATHS', value: formatNumber(Math.floor(currentDeaths)), color: 'text-arterial-red', icon: '⚰️', pulse: true }
@@ -80,18 +80,18 @@ export default function RealTimeTicker() {
   }, []);
 
   return (
-    <div className="w-full bg-hedge-fund-black border-y-2 border-blood-red shadow-2xl">
-      <div className="overflow-hidden py-4 bg-void-black">
+    <div className="w-full bg-rx-orange border-y-4 border-amber-bottle shadow-2xl">
+      <div className="overflow-hidden py-4 bg-rx-cream">
         <motion.div
           className="flex space-x-8 px-4"
           animate={{ x: [0, -50] }}
           transition={{ repeat: Infinity, duration: 1.5, ease: "linear" }}
         >
           {[...tickerItems, ...tickerItems].map((item, idx) => (
-            <div key={idx} className="flex items-center space-x-3 min-w-max px-6 py-2 bg-void-black border border-corruption-grey rounded">
+            <div key={idx} className="flex items-center space-x-3 min-w-max px-6 py-2 bg-white border-2 border-rx-orange rounded-lg shadow-rx-label">
               <span className="text-2xl">{item.icon}</span>
               <div>
-                <p className="text-xs text-corruption-grey uppercase tracking-wider">{item.label}</p>
+                <p className="text-xs text-label-black uppercase tracking-wider">{item.label}</p>
                 <p className={`text-xl font-bold ${item.color} ${item.pulse ? 'death-counter' : ''} ${item.shimmer ? 'wealth-counter' : ''}`}>
                   {item.value}
                 </p>
@@ -100,7 +100,7 @@ export default function RealTimeTicker() {
           ))}
         </motion.div>
       </div>
-      <div className="bg-emergency-orange py-2 px-4 overflow-hidden">
+      <div className="bg-warning-orange py-2 px-4 overflow-hidden border-y-2 border-label-black">
         <motion.div
           key={currentFactIndex}
           initial={{ opacity: 0, x: 100 }}
@@ -108,24 +108,24 @@ export default function RealTimeTicker() {
           transition={{ duration: 0.5 }}
           className="text-center"
         >
-          <p className="text-sm font-bold text-void-black">🚨 {scrollingFacts[currentFactIndex]}</p>
+          <p className="text-sm font-bold text-white">🚨 {scrollingFacts[currentFactIndex]}</p>
         </motion.div>
       </div>
-      <div className="bg-void-black py-3 px-4">
-        <div className="flex justify-around items-center text-xs">
+      <div className="bg-rx-cream py-3 px-4 border-t-2 border-rx-orange">
+        <div className="flex justify-around items-center text-xs text-label-black">
           <div className="text-center">
-            <p className="text-corruption-grey uppercase">Deaths/Minute</p>
-            <p className="text-blood-red font-bold">{DEATHS_PER_MINUTE.toFixed(2)}</p>
+            <p className="text-clinical-grey uppercase">Deaths/Minute</p>
+            <p className="text-death-red font-bold">{DEATHS_PER_MINUTE.toFixed(2)}</p>
           </div>
-          <div className="h-8 w-px bg-corruption-grey" />
+          <div className="h-8 w-px bg-rx-orange" />
           <div className="text-center">
-            <p className="text-corruption-grey uppercase">Wealth Gain/Second</p>
-            <p className="text-gold-bars font-bold">${BILLIONAIRE_GAIN_PER_SECOND.toFixed(2)}</p>
+            <p className="text-clinical-grey uppercase">Wealth Gain/Second</p>
+            <p className="text-wealth-gold font-bold">${BILLIONAIRE_GAIN_PER_SECOND.toFixed(2)}</p>
           </div>
-          <div className="h-8 w-px bg-corruption-grey" />
+          <div className="h-8 w-px bg-rx-orange" />
           <div className="text-center">
-            <p className="text-corruption-grey uppercase">Last Update</p>
-            <p className="text-toxic-green font-bold">{currentTime.toLocaleTimeString()}</p>
+            <p className="text-clinical-grey uppercase">Last Update</p>
+            <p className="text-pharmacy-green font-bold">{currentTime.toLocaleTimeString()}</p>
           </div>
         </div>
       </div>

@@ -17,7 +17,7 @@ import './styles/globals.css';
 function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-void-black text-settlement-white">
+      <div className="min-h-screen bg-rx-cream text-label-black">
         <RealTimeTicker />
         <Routes>
           <Route path="/" element={<Dashboard />} />
